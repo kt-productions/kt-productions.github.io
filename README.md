@@ -34,4 +34,12 @@ node --check tests/redirect.test.mjs
 4. 發布後驗證舊首頁、四個子頁、`admin/?view=revenue`、query／hash、無 JavaScript 手動連結、未知路徑，以及 `github.com/kt-productions/lanlan-pages` 是否仍轉向新倉庫。
 5. 新入口 `https://kanta-works.github.io/lanlan-pages/` 繼續依原站設定導向 `https://lanlan.kanta.works/`。兩個 GitHub Pages 網址都作為入口，最後地址列顯示正式自訂網域。
 
-GitHub 組織、倉庫與 Pages 的實際建立或部署狀態，須由雲端操作與驗證結果確認；此份來源本身不表示已發布。
+## 已發布與驗收（2026-12-01）
+
+免費組織及本倉庫已建立，首次 [Pages 部署](https://github.com/kt-productions/kt-productions.github.io/actions/runs/46529774992) 於台灣時間 06:43 成功，發布版本為 `f964fc5`。Pages 已確認使用 `main` 根目錄、啟用 HTTPS，且未設定自訂網域。
+
+- HTTP 驗證：舊五頁含尾斜線均為 200，無尾斜線會先補斜線；JS／CSS 回應及內容正確。新 Pages 五頁均以 301 導向正式網域的對應頁（200）。
+- Chrome 實測：舊五頁、無尾斜線首頁及舊 `admin.html` 都到達正式對應頁，保留 query／hash；新首頁與收益頁入口亦正常。非 LanLan 的未知根路徑停留在手動入口。
+- 舊 GitHub 倉庫連結仍轉向 `kanta-works/lanlan-pages`。七項離線測試、建置及語法檢查通過；無 JavaScript 連結已核對產出，未做實機停用 JavaScript 的測試。
+
+本次驗收未送出委託、上傳附件或傳送通知，也未重新驗收登入及後端業務流程。
