@@ -1,0 +1,14 @@
+{
+  "name": "kt-productions-redirect",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "KT Productions 舊 GitHub Pages 網址的靜態轉址入口。",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/redirect.test.mjs"
+  }
+}
